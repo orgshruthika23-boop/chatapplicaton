@@ -1,0 +1,5 @@
+Enter your username:
+🔔 Shreya joined the chat
+Shruthika: hi
+Me: hi
+❌ Shruthika left the chat

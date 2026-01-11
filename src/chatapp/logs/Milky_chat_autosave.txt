@@ -1,0 +1,7 @@
+Enter your username:
+🔔 Milky joined the chat
+Shiny: hi
+Me: hello
+Shiny: send the person.java file
+Me: okay
+❌ Shiny left the chat

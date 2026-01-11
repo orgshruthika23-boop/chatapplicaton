@@ -1,0 +1,6 @@
+Enter your username:
+📂 Your previous serialized messages:
+2025-11-27 15:32:25 - shru : hi
+🔔 shru joined the chat
+🔔 shre joined the chat
+❌ shre left the chat

@@ -1,0 +1,4 @@
+Enter your username:
+🔔 she joined the chat
+Shru: hi
+❌ Shru left the chat
